@@ -1,0 +1,87 @@
+app/01 login: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/01_login.png
+app/02 create store: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/02_create_store.png
+app/03 home: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/03_home.png
+app/04 home new store: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/04_home_new_store.png
+app/05 orders: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/05_orders.png
+app/06 order detail: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/06_order_detail.png
+app/07 products: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/07_products.png
+app/08 product detail: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/08_product_detail.png
+app/09 store: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/09_store.png
+app/10 more: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/10_more.png
+app/edge 01 home empty: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/edge_01_home_empty.png
+app/edge 02 orders empty: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/edge_02_orders_empty.png
+app/edge 03 products empty: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/edge_03_products_empty.png
+app/edge 04 home error: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/edge_04_home_error.png
+app/edge 05 home loading: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/edge_05_home_loading.png
+app/edge 06 home 320: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/edge_06_home_320.png
+app/edge 07 order 320: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/edge_07_order_320.png
+app/edge 08 long text: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/edge_08_long_text.png
+app/edge 09 unpublish sheet: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/edge_09_unpublish_sheet.png
+app/edge 10 shipping pins: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/edge_10_shipping_pins.png
+app/edge 11 csv import: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/edge_11_csv_import.png
+app/analytics: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_analytics.png
+app/branding: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_branding.png
+app/categories: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_categories.png
+app/collection detail: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_collection_detail.png
+app/collections: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_collections.png
+app/coupon form: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_coupon_form.png
+app/coupons: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_coupons.png
+app/customer detail: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_customer_detail.png
+app/customers: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_customers.png
+app/help: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_help.png
+app/home: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_home.png
+app/inventory: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_inventory.png
+app/ledger: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_ledger.png
+app/notifications: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_notifications.png
+app/orders: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_orders.png
+app/products: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_products.png
+app/return detail: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_return_detail.png
+app/returns: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_returns.png
+app/settings hub: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_settings_hub.png
+app/subscription: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_subscription.png
+app/team: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_team.png
+app/team invite: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_team_invite.png
+app/ticket: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_ticket.png
+app/wizard: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_wizard.png
+app/wizard checklist: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/app/preview_wizard_checklist.png
+store/ret 01 order: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/ret_01_order.png
+store/ret 02 wrong phone: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/ret_02_wrong_phone.png
+store/ret 03 form: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/ret_03_form.png
+store/ret 04 exchange: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/ret_04_exchange.png
+store/ret 05 status: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/ret_05_status.png
+store/store 01 home: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_01_home.png
+store/store 02 shop: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_02_shop.png
+store/store 03 filter empty: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_03_filter_empty.png
+store/store 04 product: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_04_product.png
+store/store 05 product selected: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_05_product_selected.png
+store/store 06 cart: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_06_cart.png
+store/store 07 checkout: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_07_checkout.png
+store/store 08 testpay: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_08_testpay.png
+store/store 09 confirmation: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_09_confirmation.png
+store/store 10 search: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_10_search.png
+store/store 11 collections: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_11_collections.png
+store/store 12 about: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_12_about.png
+store/store 13 contact: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_13_contact.png
+store/store 14 shipping: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_14_shipping.png
+store/store 15 returns policy: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_15_returns_policy.png
+store/store 16 privacy: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_16_privacy.png
+store/store 17 terms: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_17_terms.png
+store/store 18 cart empty: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_18_cart_empty.png
+store/store 19 tracking: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_19_tracking.png
+store/store 20 paused: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_20_paused.png
+store/store 21 home 320: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_21_home_320.png
+store/store 22 product 320: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_22_product_320.png
+store/store 23 home desktop: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_23_home_desktop.png
+store/store 24 shop desktop: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/store/store_24_shop_desktop.png
+admin/admin 00 login: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/admin/admin_00_login.png
+admin/admin 01 overview: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/admin/admin_01_overview.png
+admin/admin 02 stores: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/admin/admin_02_stores.png
+admin/admin 03 subscriptions: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/admin/admin_03_subscriptions.png
+admin/admin 04 plans: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/admin/admin_04_plans.png
+admin/admin 05 transactions: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/admin/admin_05_transactions.png
+admin/admin 06 support sla: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/admin/admin_06_support_sla.png
+admin/admin 07 integrations: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/admin/admin_07_integrations.png
+admin/admin 08 jobs: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/admin/admin_08_jobs.png
+admin/admin 09 audit: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/admin/admin_09_audit.png
+admin/admin 10 health: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/admin/admin_10_health.png
+admin/admin 11 settings: https://raw.githubusercontent.com/sasiidimi-netizen/fashion-seller-app-downloads/main/admin/admin_11_settings.png
